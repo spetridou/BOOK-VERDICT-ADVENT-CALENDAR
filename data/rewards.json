@@ -1,167 +1,26 @@
 [
-    {
-        "day": 1,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 2,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 3,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 4,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 5,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 6,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 7,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 8,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 9,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 10,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 11,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 12,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 13,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 14,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 15,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 16,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 17,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 18,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 19,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 20,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 21,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 22,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 23,
-        "reward": "10% off your next purchase"
-    }
-]
-
-[
-    {
-        "day": 24,
-        "reward": "10% off your next purchase"
-    }
+  { "day": 1,  "reward": "10% off your next purchase" },
+  { "day": 2,  "reward": "Free bookmark with any order" },
+  { "day": 3,  "reward": "Buy 2 get 1 free on paperbacks" },
+  { "day": 4,  "reward": "Free gift wrapping today only" },
+  { "day": 5,  "reward": "15% off children's books" },
+  { "day": 6,  "reward": "Free tote bag with orders over €30" },
+  { "day": 7,  "reward": "Double loyalty points today" },
+  { "day": 8,  "reward": "Free bookplate with any hardcover" },
+  { "day": 9,  "reward": "20% off a book of your choice" },
+  { "day": 10, "reward": "Free hot chocolate in-store" },
+  { "day": 11, "reward": "Free reading journal with orders over €40" },
+  { "day": 12, "reward": "Half price on one selected title" },
+  { "day": 13, "reward": "Free personalised book recommendation" },
+  { "day": 14, "reward": "10% off stationery" },
+  { "day": 15, "reward": "Free mystery book with orders over €25" },
+  { "day": 16, "reward": "25% off one item" },
+  { "day": 17, "reward": "Free bookmarks set with any purchase" },
+  { "day": 18, "reward": "Free shipping on your next order" },
+  { "day": 19, "reward": "Buy 3 books, pay for 2" },
+  { "day": 20, "reward": "Free candle with orders over €50" },
+  { "day": 21, "reward": "30% off one hardcover" },
+  { "day": 22, "reward": "Free gift card worth €5" },
+  { "day": 23, "reward": "Free signed bookplate from a local author" },
+  { "day": 24, "reward": "🎄 Merry Christmas! 40% off everything today" }
 ]
